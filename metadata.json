@@ -1,0 +1,6 @@
+{
+  "name": "Bharat AI ERP",
+  "description": "A production-grade AI-powered ERP platform for Indian businesses, featuring advanced role management, real-time analytics, and secure authentication.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
